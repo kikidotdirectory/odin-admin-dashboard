@@ -1,0 +1,17 @@
+* {
+  border: solid red 1px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: grid;
+  grid: "sidebar header" min-content
+        "sidebar main" 1fr
+        / 1fr 4fr;
+}
+
+#sidebar {
+
+}
