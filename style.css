@@ -13,5 +13,5 @@ body {
 }
 
 #sidebar {
-
+  grid-area: sidebar;
 }
