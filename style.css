@@ -17,11 +17,31 @@ body {
   padding: 0;
   height: 100vh;
   display: grid;
-  grid: "sidebar header" min-content
-        "sidebar main" 1fr
-        / 1fr 4fr;
+  grid: "sidebar header" min-content "sidebar main" 1fr / 1fr 4fr;
 }
 
 #sidebar {
   grid-area: sidebar;
 }
+
+#header {
+  grid-area: header;
+}
+
+.nav ul {
+  list-style-type: none;
+  margin:0;
+  padding:0;
+}
+
+.secondary-nav {
+  display: flex;
+  justify-content: space-between;
+
+  &>* {
+    display:flex;
+    align-items: center;
+    gap: 4px;
+  }
+}
+
