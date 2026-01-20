@@ -102,11 +102,13 @@ section.projects {
   flex-direction: column;
 }
 
-.projects {
+.projects > ul {
   flex: 1;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   grid-template-rows: repeat(3, 1fr);
+  margin: 0;
+  padding: 0;
 }
 
 section.announcements {
