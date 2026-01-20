@@ -130,10 +130,6 @@ section.trending {
   min-height: 0;
 
   & li {
-    overflow: hidden;
-  }
-  & p {
-    overflow: hidden;
-    text-overflow: ellipsis;
+    overflow: auto;
   }
 }
