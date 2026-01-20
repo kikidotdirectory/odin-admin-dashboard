@@ -57,19 +57,51 @@ body {
   display: flex;
   justify-content: space-between;
 
-  & .user-welcome {
-    display: flex;
-    gap: .25rem;
-    & .greeting {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      gap: .125rem;
-    }
-  }
+}
 
-  & .user-actions {
+.user-welcome {
+  display: flex;
+  gap: .25rem;
+
+  & .greeting {
     display: flex;
-    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: .125rem;
   }
+}
+
+.user-actions {
+  display: flex;
+  align-items: center;
+}
+
+
+main {
+  grid-area: main;
+  display: grid;
+  grid-template-areas:
+    "panel1 panel2"
+    "panel1 panel3";
+  grid-template-rows: 1fr 1fr;
+  grid-template-columns: 3fr 1fr;
+}
+
+.section-projects {
+  grid-area: panel1;
+  display: flex;
+  flex-direction: column;
+}
+
+.projects {  
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+.section-announcements {
+  grid-area: panel2;
+}
+
+.section-trending {
+  grid-area: panel3;
 }
