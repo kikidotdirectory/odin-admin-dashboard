@@ -1,11 +1,12 @@
 @font-face {
-  font-family: 'Material Symbols';
+  font-family: "Material Symbols";
   font-style: normal;
-  src: url('assets/MaterialSymbolsRounded[FILL,GRAD,opsz,wght].woff2') format('woff2');
+  src: url("assets/MaterialSymbolsRounded[FILL,GRAD,opsz,wght].woff2")
+    format("woff2");
 }
 
 .icon {
-  font-family: 'Material Symbols';
+  font-family: "Material Symbols";
 }
 
 * {
@@ -38,7 +39,7 @@ body {
   display: flex;
   justify-content: space-between;
 
-  &>* {
+  & > * {
     display: flex;
     align-items: center;
     gap: 4px;
@@ -56,18 +57,17 @@ body {
 #subheader {
   display: flex;
   justify-content: space-between;
-
 }
 
 .user-welcome {
   display: flex;
-  gap: .25rem;
+  gap: 0.25rem;
 
   & .greeting {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    gap: .125rem;
+    gap: 0.125rem;
   }
 }
 
@@ -75,7 +75,6 @@ body {
   display: flex;
   align-items: center;
 }
-
 
 main {
   grid-area: main;
@@ -93,7 +92,7 @@ main {
   flex-direction: column;
 }
 
-.projects {  
+.projects {
   flex: 1;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
