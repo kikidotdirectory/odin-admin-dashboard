@@ -7,11 +7,11 @@
 		<link rel="stylesheet" href="style.css">
 	</head>
 	<body>
-		<nav id="sidebar" class="nav">
+		<nav id="sidebar" class="primary-nav">
 			<div class="wordmark">
 				Dashboard
 			</div>
-			<ul class="tabs">
+			<ul class="tabs menu">
 				<li>Home</li>
 				<li>Profile</li>
 				<li>Messages</li>
@@ -19,17 +19,17 @@
 				<li>Tasks</li>
 				<li>Communities</li>
 			</ul>
-			<ul class="tabs">
+			<ul class="tabs menu">
 				<li>Settings</li>
 				<li>Support</li>
 				<li>Privacy</li>
 			</ul>
 		</nav>
 		<div id="header">
-			<div class="secondary-nav nav">
+			<div class="secondary-nav">
 				<div class="search-bar"><span class="icon">search</span>
 				<input type="text" class="search-bar"></div>
-				<ul class="user-utilities">
+				<ul class="user-utilities menu">
 					<li>
 						<button type="button">
 							<span class="icon">notifications</span>
@@ -47,7 +47,21 @@
 					</li>
 				</ul>
 			</div>
-			<div class="user-actions"></div>
+			<div id="subheader">
+				<div class="user-welcome">
+					<div class="profile-picture"></div>
+					<!-- not sure about the semantics of this -->
+					<div class="greeting">
+						Hi there,
+						<span class="user-name">Morgan Oakely (@morgan)</span>
+					</div>
+				</div>
+				<ul class="user-actions menu">
+					<li><button>New</button></li>
+					<li><button>Upload</button></li>
+					<li><button>Share</button></li>
+				</ul>
+			</div>
 		</div>
 	</body>
 </html>
