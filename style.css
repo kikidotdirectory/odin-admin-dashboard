@@ -97,11 +97,18 @@ main {
   flex: 1;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(3, 1fr);
 }
+
 .section-announcements {
   grid-area: panel2;
 }
 
 .section-trending {
   grid-area: panel3;
+}
+
+.project-actions {
+  display: flex;
+  align-items: center;
 }
