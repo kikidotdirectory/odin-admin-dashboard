@@ -74,6 +74,7 @@ body {
   padding-top: var(--spacing-m);
   padding-right: var(--spacing-m);
   padding-left: var(--spacing-l);
+  padding-bottom: var(--spacing-s);
 
   background-color: var(--bg-primary);
 
@@ -161,7 +162,7 @@ section.projects {
   flex-direction: column;
 }
 
-.projects > ul {
+.projects-list {
   flex: 1;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
