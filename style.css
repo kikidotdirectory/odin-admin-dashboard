@@ -157,7 +157,7 @@ main {
 section {
   display: flex;
   flex-direction: column;
-  overflow: auto;
+  overflow: visible;
   min-height: 0;
   max-height: 100%;
 
@@ -219,6 +219,9 @@ section.trending {
   min-height: 0;
 
   background-color: var(--bg-primary);
-  padding-left: var(--spacing-m);
   border-radius: var(--corner-m);
+
+  padding-left: var(--spacing-m);
+  padding-top: var(--spacing-m);
+  box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
 }
