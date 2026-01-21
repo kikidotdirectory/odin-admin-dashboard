@@ -7,6 +7,7 @@
   --bg-secondary: var(--secondary);
   --text-on-primary: #000;
   --text-on-accent: var(--primary);
+  --spacing-m: 1rem;
 }
 @font-face {
   font-family: "Material Symbols";
@@ -32,6 +33,12 @@ body {
   grid-area: sidebar;
   background-color: var(--bg-secondary);
   color: var(--text-on-accent);
+  padding-left: var(--spacing-m);
+  padding-top: var(--spacing-m);
+
+  & h1 {
+    margin-top: 0;
+  }
 
   & .icon {
     display: inline-block;
@@ -52,7 +59,7 @@ body {
   align-items: center;
   font-size: 1rem;
   width: 100%;
-  
+
   & .icon {
     font-size: 1.3rem;
     font-weight: 300;
@@ -60,6 +67,8 @@ body {
 }
 
 #header {
+  padding-top: var(--spacing-m);
+  padding-right: var(--spacing-m);
   grid-area: header;
 }
 
