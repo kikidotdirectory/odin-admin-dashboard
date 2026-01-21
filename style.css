@@ -16,6 +16,7 @@
   --spacing-l: 2rem;
   --corner-m: 8px;
   --corner-l: 16px;
+  --shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
 }
 
 @font-face {
@@ -116,6 +117,9 @@ button.icon {
   padding-bottom: var(--spacing-s);
 
   background-color: var(--bg-primary);
+
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  overflow: visible;
 
   & .secondary-nav {
     margin-bottom: var(--spacing-m);
@@ -259,7 +263,7 @@ section.trending {
   border-radius: var(--corner-m);
 
   padding: var(--spacing-m);
-  box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+  box-shadow: var(--shadow);
 
   & p {
     color: var(--subtle-text-on-primary);
