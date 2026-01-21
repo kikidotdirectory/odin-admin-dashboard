@@ -116,6 +116,7 @@ section.projects {
 
 section.announcements {
   grid-area: panel2;
+  /* make announcements scrollable if they are too long */
   & li {
     overflow: auto;
   }
