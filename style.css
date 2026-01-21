@@ -8,10 +8,13 @@
   --bg-secondary: var(--secondary);
   --text-on-primary: #000;
   --text-on-accent: var(--primary);
+  --spacing-xs: 0.25rem;
   --spacing-s: 0.5rem;
+  --spacing-sm: 0.75rem;
   --spacing-m: 1rem;
   --spacing-l: 2rem;
   --corner-m: 8px;
+  --corner-l: 16px;
 }
 
 @font-face {
@@ -90,7 +93,6 @@ button.icon {
   color: inherit;
   display: flex;
   align-items: center;
-  font-size: 1rem;
   width: 100%;
 
   & .icon {
@@ -163,6 +165,14 @@ button.icon {
 .user-actions {
   display: flex;
   align-items: center;
+  gap: var(--spacing-s);
+}
+
+.user-actions button {
+  padding: var(--spacing-s) var(--spacing-sm);
+  background-color: var(--bg-secondary);
+  color: var(--text-on-accent);
+  border-radius: var(--corner-l);
 }
 
 main {
