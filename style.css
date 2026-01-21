@@ -86,14 +86,13 @@ main {
     "panel1 panel3";
   grid-template-rows: 1fr 1fr;
   grid-template-columns: 3fr 1fr;
-  overflow: hidden;
   min-height: 0;
 }
 
 section {
   display: flex;
   flex-direction: column;
-  overflow: hidden;
+  overflow: auto;
   min-height: 0;
   max-height: 100%;
 }
