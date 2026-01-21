@@ -64,6 +64,8 @@ body {
   gap: 0.25rem;
   max-height: min-content;
   flex-grow: 1;
+  padding-top: 4px;
+  padding-bottom: 4px;
 
   & .text {
     display: flex;
@@ -114,6 +116,9 @@ section.projects {
 
 section.announcements {
   grid-area: panel2;
+  & li {
+    overflow: auto;
+  }
 }
 
 section.trending {
@@ -131,8 +136,4 @@ section.trending {
   flex: 1;
   min-width: 0;
   min-height: 0;
-
-  & li {
-    overflow: auto;
-  }
 }
