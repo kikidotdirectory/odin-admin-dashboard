@@ -59,13 +59,13 @@ body {
   justify-content: space-between;
 }
 
-.user-welcome {
+.pfp-user-text {
   display: flex;
   gap: 0.25rem;
   max-height: min-content;
   flex-grow: 1;
 
-  & .greeting {
+  & .text {
     display: flex;
     flex-direction: column;
     justify-content: center;
