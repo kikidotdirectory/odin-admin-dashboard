@@ -218,11 +218,6 @@ section.trending {
   grid-area: panel3;
 }
 
-.project-actions {
-  display: flex;
-  align-items: center;
-}
-
 .card {
   position: relative;
   display: flex;
@@ -243,6 +238,13 @@ section.trending {
   padding-top: var(--spacing-l);
   display: grid;
   grid-template-rows: min-content auto min-content;
+}
+
+.project-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--spacing-s);
 }
 
 .projects-list .card::before {
