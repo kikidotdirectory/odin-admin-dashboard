@@ -49,16 +49,28 @@ body {
   grid-template-columns: minmax(10rem, 10vw) 4fr;
 }
 
+h1,
+h2,
+h3,
+h4 {
+  margin-top: 0;
+  margin-bottom: var(--spacing-m);
+}
+
+h4 {
+  margin-bottom: var(--spacing-s);
+}
+
+p {
+  margin: 0;
+}
+
 #sidebar {
   grid-area: sidebar;
   background-color: var(--bg-secondary);
   color: var(--text-on-accent);
   padding-left: var(--spacing-m);
   padding-top: var(--spacing-m);
-
-  & h1 {
-    margin-top: 0;
-  }
 
   & .icon {
     display: inline-block;
@@ -173,22 +185,6 @@ section {
   overflow: visible;
   min-height: 0;
   max-height: 100%;
-
-  & h1,
-  h2,
-  h3,
-  h4 {
-    margin-top: 0;
-    margin-bottom: var(--spacing-m);
-  }
-
-  & h4 {
-    margin-bottom: var(--spacing-s);
-  }
-
-  & p {
-    margin: 0;
-  }
 }
 
 section.projects {
