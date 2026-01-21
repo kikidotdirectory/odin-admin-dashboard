@@ -75,6 +75,8 @@ body {
   padding-right: var(--spacing-m);
   padding-left: var(--spacing-l);
 
+  background-color: var(--bg-primary);
+
   & .secondary-nav {
     margin-bottom: var(--spacing-m);
   }
@@ -141,6 +143,8 @@ main {
   grid-template-columns: 3fr 1fr;
   min-height: 0;
   padding: var(--spacing-m);
+
+  background-color: var(--bg-primary-variant);
 }
 
 section {
@@ -189,4 +193,5 @@ section.trending {
   flex: 1;
   min-width: 0;
   min-height: 0;
+  background-color: var(--bg-primary);
 }
