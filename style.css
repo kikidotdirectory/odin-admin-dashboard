@@ -18,6 +18,16 @@
 }
 
 @font-face {
+  font-family: "Roboto";
+  src: url("assets/RobotoVariable.ttf") format("truetype");
+  font-style: normal;
+}
+
+* {
+  font-family: "Roboto";
+}
+
+@font-face {
   font-family: "Material Symbols";
   font-style: normal;
   src: url("assets/MaterialSymbolsRounded[FILL,GRAD,opsz,wght].woff2")
@@ -40,6 +50,7 @@ h1,
 h2,
 h3,
 h4 {
+  font-weight: 500;
   margin-top: 0;
   margin-bottom: var(--spacing-m);
 }
@@ -150,7 +161,7 @@ button.icon {
     justify-content: center;
   }
   & p {
-    font-weight: bold;
+    font-weight: 500;
   }
 
   & .profile-picture {
