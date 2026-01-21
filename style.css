@@ -29,7 +29,11 @@ body {
   padding: 0;
   height: 100vh;
   display: grid;
-  grid: "sidebar header" min-content "sidebar main" 1fr / 1fr 4fr;
+  grid-template-areas:
+    "sidebar header"
+    "sidebar main";
+  grid-template-rows: min-content 1fr;
+  grid-template-columns: minmax(10rem, 10vw) 4fr;
 }
 
 #sidebar {
