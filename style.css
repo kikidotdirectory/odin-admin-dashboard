@@ -7,7 +7,9 @@
   --bg-secondary: var(--secondary);
   --text-on-primary: #000;
   --text-on-accent: var(--primary);
+  --spacing-s: 0.5rem;
   --spacing-m: 1rem;
+  --spacing-l: 2rem;
 }
 @font-face {
   font-family: "Material Symbols";
@@ -67,9 +69,15 @@ body {
 }
 
 #header {
+  grid-area: header;
+
   padding-top: var(--spacing-m);
   padding-right: var(--spacing-m);
-  grid-area: header;
+  padding-left: var(--spacing-l);
+
+  & .secondary-nav {
+    margin-bottom: var(--spacing-m);
+  }
 }
 
 .menu {
@@ -132,6 +140,7 @@ main {
   grid-template-rows: 1fr 1fr;
   grid-template-columns: 3fr 1fr;
   min-height: 0;
+  padding: var(--spacing-m);
 }
 
 section {
