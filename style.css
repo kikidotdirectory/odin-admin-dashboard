@@ -1,3 +1,13 @@
+:root {
+  --primary: #fff;
+  --primary-variant: rgb(222, 228, 237);
+  --secondary: rgb(33, 134, 201);
+  --bg-primary: var(--primary);
+  --bg-primary-variant: var(--primary-variant);
+  --bg-secondary: var(--secondary);
+  --text-on-primary: #000;
+  --text-on-accent: var(--primary);
+}
 @font-face {
   font-family: "Material Symbols";
   font-style: normal;
