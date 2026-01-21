@@ -13,6 +13,7 @@
   --spacing-l: 2rem;
   --corner-m: 8px;
 }
+
 @font-face {
   font-family: "Material Symbols";
   font-style: normal;
@@ -23,6 +24,17 @@
 .icon {
   font-family: "Material Symbols";
   font-weight: normal;
+}
+
+button.icon {
+  padding: 0;
+  margin: 0;
+  border-radius: 0;
+  border: none;
+  background-color: transparent;
+  align-items: center;
+  font-size: 1.5rem;
+  font-weight: 300;
 }
 
 body {
