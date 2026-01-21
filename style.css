@@ -146,6 +146,7 @@ main {
   padding: var(--spacing-m);
 
   background-color: var(--bg-primary-variant);
+  gap: var(--spacing-m);
 }
 
 section {
@@ -169,6 +170,7 @@ section.projects {
   grid-template-rows: repeat(3, 1fr);
   margin: 0;
   padding: 0;
+  gap: var(--spacing-s);
 }
 
 section.announcements {
