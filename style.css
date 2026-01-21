@@ -7,6 +7,7 @@
   --bg-primary-variant: var(--primary-variant);
   --bg-secondary: var(--secondary);
   --text-on-primary: #000;
+  --subtle-text-on-primary: rgb(88, 88, 88);
   --text-on-accent: var(--primary);
   --spacing-xs: 0.25rem;
   --spacing-s: 0.5rem;
@@ -159,17 +160,21 @@ button.icon {
     flex-direction: column;
     justify-content: center;
   }
-  & p {
-    font-weight: 500;
-  }
 
   & .profile-picture {
     height: 2.2lh;
+  }
+
+  & .description {
+    color: var(--subtle-text-on-primary);
   }
 }
 
 #subheader .pfp-user-text {
   font-size: 1.1rem;
+  & p {
+    font-weight: 500;
+  }
 }
 
 .user-actions {
@@ -228,6 +233,9 @@ section.trending {
   grid-area: panel3;
 }
 
+.trending li {
+  margin-bottom: var(--spacing-m);
+}
 .projects-list {
   flex: 1;
   display: grid;
@@ -252,6 +260,10 @@ section.trending {
 
   padding: var(--spacing-m);
   box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+
+  & p {
+    color: var(--subtle-text-on-primary);
+  }
 }
 
 .projects-list .card {
