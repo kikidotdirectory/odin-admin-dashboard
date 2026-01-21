@@ -30,6 +30,32 @@ body {
 
 #sidebar {
   grid-area: sidebar;
+  background-color: var(--bg-secondary);
+  color: var(--text-on-accent);
+
+  & .icon {
+    display: inline-block;
+    width: 2rem;
+    vertical-align: bottom;
+    text-align: center;
+  }
+}
+
+#sidebar button {
+  padding: 0;
+  margin: 0;
+  border-radius: 0;
+  border: none;
+  background-color: transparent;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+
+  & .icon {
+    font-size: 1.3rem;
+    font-weight: 300;
+  }
 }
 
 #header {
