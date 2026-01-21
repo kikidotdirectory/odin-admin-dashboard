@@ -152,7 +152,6 @@ button.icon {
 
 .pfp-user-text {
   display: flex;
-  font-size: 1.1rem;
   gap: var(--spacing-s);
 
   & .text {
@@ -167,6 +166,10 @@ button.icon {
   & .profile-picture {
     height: 2.2lh;
   }
+}
+
+#subheader .pfp-user-text {
+  font-size: 1.1rem;
 }
 
 .user-actions {
