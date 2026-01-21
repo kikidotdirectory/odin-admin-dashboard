@@ -240,6 +240,8 @@ section.trending {
 
 .projects-list .card {
   padding-top: var(--spacing-l);
+  display: grid;
+  grid-template-rows: min-content auto min-content;
 }
 
 .projects-list .card::before {
