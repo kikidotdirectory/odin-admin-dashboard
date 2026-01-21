@@ -199,6 +199,8 @@ section.announcements {
   /* make announcements scrollable if they are too long */
   & li {
     overflow: auto;
+    margin-bottom: var(--spacing-s);
+    margin-top: var(--spacing-s);
   }
 }
 
@@ -221,7 +223,6 @@ section.trending {
   background-color: var(--bg-primary);
   border-radius: var(--corner-m);
 
-  padding-left: var(--spacing-m);
-  padding-top: var(--spacing-m);
+  padding: var(--spacing-m);
   box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
 }
