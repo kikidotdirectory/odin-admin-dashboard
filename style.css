@@ -198,16 +198,6 @@ section.projects {
   flex-direction: column;
 }
 
-.projects-list {
-  flex: 1;
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  grid-template-rows: repeat(3, 1fr);
-  margin: 0;
-  padding: 0;
-  gap: var(--spacing-m);
-}
-
 section.announcements {
   grid-area: panel2;
   /* make announcements scrollable if they are too long */
@@ -220,6 +210,16 @@ section.announcements {
 
 section.trending {
   grid-area: panel3;
+}
+
+.projects-list {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  margin: 0;
+  padding: 0;
+  gap: var(--spacing-m);
 }
 
 .card {
