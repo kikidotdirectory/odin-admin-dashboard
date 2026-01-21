@@ -230,6 +230,10 @@ section.trending {
   box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
 }
 
+.projects-list .card {
+  padding-top: var(--spacing-l);
+}
+
 .projects-list .card::before {
   position: absolute;
   content: "";
